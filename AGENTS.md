@@ -1,7 +1,7 @@
 # Proyecto
 
 ## Arquitectura
-- Repositorio remoto: [HealthTracker](https://github.com/turiDev7/HealthTracker). Vacío al consultar; stack y estructura sin definir.
+- Repositorio remoto: [HealthTracker](https://github.com/turiDev7/HealthTracker), rama `main`. Stack y estructura sin definir.
 - Contexto operativo y estado: `PROJECT_STATE.md`.
 
 ## Reglas obligatorias

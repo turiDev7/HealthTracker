@@ -1,7 +1,7 @@
 # Estado del proyecto
 
 ## Estado actual
-- [HealthTracker en GitHub](https://github.com/turiDev7/HealthTracker) está vacío según GitHub (2026-12-17). La carpeta local contiene solo Git y estos documentos.
+- [HealthTracker en GitHub](https://github.com/turiDev7/HealthTracker), rama `main`: inicializado con estos documentos. Sin código de aplicación.
 - No hay funcionalidades implementadas ni verificadas. Stack y arquitectura sin definir.
 
 ## Pendiente
@@ -9,4 +9,4 @@
 - Implementar y verificar funcionalidades; registrar aquí su funcionamiento y archivos principales.
 
 ## Último cambio
-- `AGENTS.md`: añadida la convención de commits en inglés para cambios relevantes y su publicación. `PROJECT_STATE.md`: registrada la decisión.
+- `AGENTS.md`: convención de commits en inglés y publicación. `PROJECT_STATE.md`: registrada la decisión y la inicialización de `main`.
