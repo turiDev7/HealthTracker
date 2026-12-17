@@ -1,17 +1,21 @@
 # Estado del proyecto
 
 ## Estado actual
-- Paso 1 preparado, pendiente de aprobación. Sin código de aplicación.
-- Propuesta técnica y funcional en `DESIGN.md`.
+- Primera versión Android implementada y compilada. APK de depuración en `app/build/outputs/apk/debug/app-debug.apk`.
+- Diario, configuración, progreso semanal y mensual, gráficos y copias JSON disponibles.
+- Recordatorios con AlarmManager, permisos opcionales de alarmas exactas y recuperación tras reinicio.
 
-## Decisiones propuestas
-- Android nativo con Kotlin, Jetpack Compose, Room y arquitectura por capas.
-- Datos locales; historial diario preservado mediante versiones de pautas.
-- Recordatorios con AlarmManager y alternativa inexacta cuando corresponda.
+## Arquitectura
+- Kotlin, Compose, ViewModel, Room y repositorio local. Historial de pautas versionado.
+- Reglas de métricas en `TrackingMetrics.kt`. Las tomas pendientes de días cerrados cuentan como olvidadas.
+- Copias manuales mediante el selector de archivos. Restaurar reemplaza los datos tras confirmación.
 
-## Próximo paso
-- Tras confirmar el diseño, implementar persistencia y dominio (paso 2).
+## Verificación
+- `:app:assembleDebug` y `:app:testDebugUnitTest` correctos.
+- Instalación y apertura en emulador verificadas. Registro de peso y navegación al progreso comprobados.
+- Pendiente validar entregas de notificaciones, restauración y migraciones en dispositivos reales.
 
-## Archivos modificados
-- `DESIGN.md`: propuesta de pantallas, datos, métricas y fases.
-- `PROJECT_STATE.md`: estado y decisiones del paso 1.
+## Archivos principales
+- `app/src/main/`: interfaz, persistencia, métricas, copias y recordatorios.
+- `app/src/test/`: pruebas de métricas.
+- `README.md`: uso y compilación. `DESIGN.md`: diseño y decisiones.

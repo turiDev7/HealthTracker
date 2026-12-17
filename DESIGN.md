@@ -14,7 +14,7 @@ Aplicación Android personal, sin cuenta ni servidor. Registro manual de peso, a
 ## Pantallas
 - **Hoy**: fecha, peso editable, actividad y objetivo opcional, tomas ordenadas por hora y agrupadas cuando proceda. Checks individuales y acción para marcar un grupo con opción de deshacer.
 - **Historial**: selector de fecha y registros diarios editables, reutilizando la vista diaria.
-- **Progreso**: selector de mes, gráfico de peso, totales y media de actividad, días cumplidos, adherencia y días con omisiones por suplemento.
+- **Progreso**: selector semanal y mensual, gráficos de peso, actividad y adherencia global y por suplemento, con totales y días cumplidos o fallados.
 - **Configuración**: suplementos, grupos, horarios, actividad y recordatorios. Altas, edición, desactivación y eliminación con conservación del historial.
 
 ## Datos
@@ -46,3 +46,9 @@ Los resúmenes mensuales se calculan desde los registros mediante consultas y fu
 - JUnit para reglas, pruebas de Room y pruebas de interfaz en emulador. Versiones compatibles y vigentes se fijarán al iniciar el proyecto.
 
 Referencia de plataforma: https://developer.android.com/develop/background-work/services/alarms
+
+## Primera versión
+- Copias JSON exportables y restaurables mediante el selector de archivos de Android.
+- Media de actividad sobre días con seguimiento. Hoy se excluye de los fallos hasta su cierre.
+- Alarmas exactas con acceso especial opcional; alternativa inexacta si no se concede.
+
