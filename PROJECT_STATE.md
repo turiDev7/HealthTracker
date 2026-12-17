@@ -1,12 +1,17 @@
 # Estado del proyecto
 
 ## Estado actual
-- [HealthTracker en GitHub](https://github.com/turiDev7/HealthTracker), rama `main`: inicializado con estos documentos. Sin código de aplicación.
-- No hay funcionalidades implementadas ni verificadas. Stack y arquitectura sin definir.
+- Paso 1 preparado, pendiente de aprobación. Sin código de aplicación.
+- Propuesta técnica y funcional en `DESIGN.md`.
 
-## Pendiente
-- Definir alcance, stack y estructura de la aplicación.
-- Implementar y verificar funcionalidades; registrar aquí su funcionamiento y archivos principales.
+## Decisiones propuestas
+- Android nativo con Kotlin, Jetpack Compose, Room y arquitectura por capas.
+- Datos locales; historial diario preservado mediante versiones de pautas.
+- Recordatorios con AlarmManager y alternativa inexacta cuando corresponda.
 
-## Último cambio
-- `AGENTS.md`: convención de commits en inglés y publicación. `PROJECT_STATE.md`: registrada la decisión y la inicialización de `main`.
+## Próximo paso
+- Tras confirmar el diseño, implementar persistencia y dominio (paso 2).
+
+## Archivos modificados
+- `DESIGN.md`: propuesta de pantallas, datos, métricas y fases.
+- `PROJECT_STATE.md`: estado y decisiones del paso 1.
